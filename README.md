@@ -26,7 +26,7 @@ The implementation follows the technical constraints specified in the challenge 
 | Router configuration | `createBrowserRouter` |
 | Data loading | React Router `loader` |
 | Styling | Tailwind CSS |
-| State management | React Router and React built-in hooks |
+| State management | URL Search Parameters and React Router hooks |
 
 ### Library Restrictions
 
@@ -37,6 +37,17 @@ The following external state-management and form libraries are not used:
 - React Hook Form
 
 The application relies on React Router and React built-in capabilities to manage filter state and application navigation.
+
+## How It Works
+
+1. The catalog loads the supplied dummy data through React Router's loader.
+2. The Main Category dropdown displays the available categories.
+3. Selecting a category updates the URL and loads its relevant subcategories.
+4. Selecting a subcategory loads the available brands.
+5. Selecting a brand filters the product list to matching products.
+6. The breadcrumb updates according to the selected filters.
+7. Refreshing the browser preserves the selections through URL Search Parameters.
+8. Reset Filter clears the selections and restores the initial catalog state.
 
 ## Functional Requirements
 
@@ -172,6 +183,11 @@ The original product names, IDs, relationships, and prices are preserved.
 
 ```text
 product-catalog/
+├── docs/
+│   │   └── screenshots/
+│   │       ├── initial-state.png
+│   │       ├── category-selected.png
+│   │       └── brand-selected.png
 ├── public/
 ├── src/
 │   ├── app/
@@ -214,7 +230,7 @@ product-catalog/
 Clone the repository:
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Stayonclassic/code-challenge-milestone1.git product-catalog
 ```
 
 Navigate to the project directory:
@@ -286,46 +302,6 @@ Selecting a main category populates the relevant subcategories and updates the p
 Selecting a subcategory and brand updates the breadcrumb and displays the matching product.
 
 ![Product catalog with category, subcategory, and brand selected](docs/screenshots/brand-selected.png)
-
-## Grading Criteria
-
-The challenge evaluates the implementation across four components.
-
-### 1. Documentation
-
-Provide a clear and structured explanation of the application, its implementation, and how to run the project.
-
-### 2. Problem-Solving Approach
-
-Demonstrate an efficient approach to managing dependent dropdowns, filtering product data, and synchronizing application state with URL search parameters.
-
-### 3. Code Quality
-
-Maintain clean, readable, and maintainable code through appropriate component structure, TypeScript definitions, and straightforward implementation.
-
-### 4. Correctness
-
-Ensure the application correctly satisfies the functional requirements and technical specifications described in the challenge brief.
-
-## Deliverables
-
-The completed challenge includes the following deliverables:
-
-### 1. Source Code Repository
-
-A public GitHub repository containing the complete source code of the application.
-
-The repository link must be submitted through the designated Coda document.
-
-### 2. Visual Documentation
-
-Screenshots of the final working application demonstrating:
-
-- Cascading dropdowns in action.
-- The populated product list.
-- The selected filter combinations.
-
-Screenshots are included directly in this README file and can also be attached to the Coda submission.
 
 ---
 
