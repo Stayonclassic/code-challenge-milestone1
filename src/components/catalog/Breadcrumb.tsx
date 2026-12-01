@@ -1,10 +1,6 @@
 import { Link } from "react-router-dom";
 
-import type {
-  Category,
-  SubCategory,
-  Brand,
-} from "@/types/catalog";
+import type { Category, SubCategory, Brand } from "@/types/catalog";
 
 interface BreadcrumbProps {
   category: Category | null;

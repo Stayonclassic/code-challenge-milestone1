@@ -1,9 +1,6 @@
 "use client";
 
-import {
-  createBrowserRouter,
-  RouterProvider,
-} from "react-router-dom";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 import { catalogRoutes } from "@/router/catalog-router";
 
