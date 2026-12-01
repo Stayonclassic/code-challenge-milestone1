@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
+/* Catalog color palette */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+
+  --catalog-page: #f3f1ea;
+  --catalog-surface: #ffffff;
+  --catalog-ink: #292c27;
+  --catalog-muted: #74766e;
+  --catalog-line: #dedbd1;
+  --catalog-accent: #69745d;
+  --catalog-accent-hover: #59634f;
+  --catalog-soft: #eae8df;
+  --catalog-disabled: #f0efea;
 }
 
+/* Tailwind theme variables */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-catalog-page: var(--catalog-page);
+  --color-catalog-surface: var(--catalog-surface);
+  --color-catalog-ink: var(--catalog-ink);
+  --color-catalog-muted: var(--catalog-muted);
+  --color-catalog-line: var(--catalog-line);
+  --color-catalog-accent: var(--catalog-accent);
+  --color-catalog-accent-hover: var(--catalog-accent-hover);
+  --color-catalog-soft: var(--catalog-soft);
+  --color-catalog-disabled: var(--catalog-disabled);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background-color: var(--catalog-page);
+  color: var(--catalog-ink);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
